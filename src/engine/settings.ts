@@ -1,0 +1,28 @@
+import type { Settings } from './types';
+
+export const DEFAULT_SETTINGS: Settings = {
+  zoneName: 'منطقة ضغط الوسط',
+  clientName: 'بلدية نابلس — دائرة المياه',
+  perCapitaLpcd: 100,
+  defaultLossRate: 0.3,
+  weeklySupplyM3: null,
+  defaultValveFlowM3h: 45,
+  valveFlowOverrides: {},
+  lowDemandStart: 22,
+  lowDemandEnd: 6,
+  deliveredDefinition: 'measured',
+  lossGapThreshold: 0.3,
+  monthlyChangeThreshold: 0.35,
+  stuckMeterMonths: 3,
+  pricePerM3: 3.8,
+  weights: { elevation: 30, endOfLine: 25, compensation: 30, complaints: 15 },
+  slotHours: 2,
+  maxConcurrentValves: 3,
+  gentleFlowFactor: 0.8,
+  highElevationMarginM: 50,
+  designVelocityMs: 1,
+  sessionsPerWeek: 3,
+  minLpcdWarning: 60,
+  maxCompensationBoost: 0.1,
+  weekStart: '2026-12-05',
+};
